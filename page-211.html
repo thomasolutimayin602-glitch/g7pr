@@ -211,6 +211,19 @@
       text-align: left;
       cursor: pointer;
     }
+    button[data-target] {
+      line-height: 1.5;
+    }
+    ruby {
+      ruby-align: center;
+    }
+    rt {
+      font-size: 0.6em;
+      line-height: 1;
+      color: #6b6255;
+      user-select: none;
+    }
+
     button[data-target] b {
       display: inline-block;
       min-width: 1.7em;
@@ -749,15 +762,15 @@
       <div id="point-panel-content" class="panel-content">
         <h1>第 200 页</h1>
         <p class="meta">优先标出完整日语句子；本页没有完整句时才标出日语词汇。中文说明和单独假名不生成点读热区。本页 9 个热区。</p>
-        <ol><li><button type="button" data-target="h-001" data-audio-id="e85ad3ff33b32693" data-audio-src="audio/e85ad3ff33b32693.mp3"><b>句</b>すてきな物語ですね。<span class="audio-badge source">原声</span></button></li>
-<li><button type="button" data-target="h-002" data-audio-id="20de17814253011c" data-audio-src="audio/20de17814253011c.mp3"><b>句</b>約束はとても大切です。<span class="audio-badge source">原声</span></button></li>
-<li><button type="button" data-target="h-003" data-audio-id="7bc3599d20f46491" data-audio-src="audio/7bc3599d20f46491.mp3"><b>句</b>みんな約束を守りましょう。<span class="audio-badge source">原声</span></button></li>
-<li><button type="button" data-target="h-004" data-audio-id="b4d8a0335b44cd89" data-audio-src="audio/b4d8a0335b44cd89.mp3"><b>句</b>じゃ、そろそろ時間になりました。<span class="audio-badge source">原声</span></button></li>
-<li><button type="button" data-target="h-005" data-audio-id="ffe2574a37ad94bf" data-audio-src="audio/ffe2574a37ad94bf.mp3"><b>句</b>今日はこれで終わります。<span class="audio-badge source">原声</span></button></li>
-<li><button type="button" data-target="h-006" data-audio-id="aee593abe2b8663c" data-audio-src="audio/aee593abe2b8663c.mp3"><b>句</b>）という約束を守りました。<span class="audio-badge pending">合成音</span></button></li>
-<li><button type="button" data-target="h-007" data-audio-id="4c4f60881d154c8d" data-audio-src="audio/4c4f60881d154c8d.mp3"><b>词</b>いっしょに市場へ出かけます<span class="audio-badge pending">合成音</span></button></li>
-<li><button type="button" data-target="h-008" data-audio-id="1714f2d6534f0805" data-audio-src="audio/1714f2d6534f0805.mp3"><b>词</b>豚の料理を作ります<span class="audio-badge pending">合成音</span></button></li>
-<li><button type="button" data-target="h-009" data-audio-id="8168264a1691a9aa" data-audio-src="audio/8168264a1691a9aa.mp3"><b>词</b>包丁を研ぎます<span class="audio-badge pending">合成音</span></button></li></ol>
+        <ol><li><button type="button" data-target="h-001" data-audio-id="e85ad3ff33b32693" data-audio-src="audio/e85ad3ff33b32693.mp3"><b>句</b>すてきな<ruby>物語<rt>ものがたり</rt></ruby>ですね。 <span class="audio-badge source">原声</span></button></li>
+<li><button type="button" data-target="h-002" data-audio-id="20de17814253011c" data-audio-src="audio/20de17814253011c.mp3"><b>句</b><ruby>約束<rt>やくそく</rt></ruby>はとても大切です。 <span class="audio-badge source">原声</span></button></li>
+<li><button type="button" data-target="h-003" data-audio-id="7bc3599d20f46491" data-audio-src="audio/7bc3599d20f46491.mp3"><b>句</b>みんな<ruby>約束<rt>やくそく</rt></ruby>を守りましょう。 <span class="audio-badge source">原声</span></button></li>
+<li><button type="button" data-target="h-004" data-audio-id="b4d8a0335b44cd89" data-audio-src="audio/b4d8a0335b44cd89.mp3"><b>句</b>じゃ、そろそろ時間になりました。 <span class="audio-badge source">原声</span></button></li>
+<li><button type="button" data-target="h-005" data-audio-id="ffe2574a37ad94bf" data-audio-src="audio/ffe2574a37ad94bf.mp3"><b>句</b>今日はこれで<ruby>終<rt>お</rt></ruby>わります。 <span class="audio-badge source">原声</span></button></li>
+<li><button type="button" data-target="h-006" data-audio-id="aee593abe2b8663c" data-audio-src="audio/aee593abe2b8663c.mp3"><b>句</b>）という<ruby>約束<rt>やくそく</rt></ruby>を守りました。 <span class="audio-badge pending">合成音</span></button></li>
+<li><button type="button" data-target="h-007" data-audio-id="4c4f60881d154c8d" data-audio-src="audio/4c4f60881d154c8d.mp3"><b>词</b>いっしょに<ruby>市場<rt>いちば</rt></ruby>へ出かけます <span class="audio-badge pending">合成音</span></button></li>
+<li><button type="button" data-target="h-008" data-audio-id="1714f2d6534f0805" data-audio-src="audio/1714f2d6534f0805.mp3"><b>词</b><ruby>豚<rt>ぶた</rt></ruby>の料理を作ります <span class="audio-badge pending">合成音</span></button></li>
+<li><button type="button" data-target="h-009" data-audio-id="8168264a1691a9aa" data-audio-src="audio/8168264a1691a9aa.mp3"><b>词</b><ruby>包丁<rt>ほうちょう</rt></ruby>を<ruby>研<rt>と</rt></ruby>ぎます <span class="audio-badge pending">合成音</span></button></li></ol>
       </div>
     </aside>
   </div>

@@ -211,6 +211,19 @@
       text-align: left;
       cursor: pointer;
     }
+    button[data-target] {
+      line-height: 1.5;
+    }
+    ruby {
+      ruby-align: center;
+    }
+    rt {
+      font-size: 0.6em;
+      line-height: 1;
+      color: #6b6255;
+      user-select: none;
+    }
+
     button[data-target] b {
       display: inline-block;
       min-width: 1.7em;
@@ -834,23 +847,23 @@
       <div id="point-panel-content" class="panel-content">
         <h1>第 90 页</h1>
         <p class="meta">优先标出完整日语句子；本页没有完整句时才标出日语词汇。中文说明和单独假名不生成点读热区。本页 17 个热区。</p>
-        <ol><li><button type="button" data-target="h-001" data-audio-id="a3125461501bbbe0" data-audio-src="audio/a3125461501bbbe0.mp3"><b>句</b>雑誌はここです。<span class="audio-badge source">原声</span></button></li>
-<li><button type="button" data-target="h-002" data-audio-id="a21fda1e80e3189b" data-audio-src="audio/a21fda1e80e3189b.mp3"><b>句</b>小説はそこです。<span class="audio-badge source">原声</span></button></li>
-<li><button type="button" data-target="h-003" data-audio-id="7962e5e0ad085808" data-audio-src="audio/7962e5e0ad085808.mp3"><b>句</b>辞書はあそこです。<span class="audio-badge source">原声</span></button></li>
-<li><button type="button" data-target="h-004" data-audio-id="02a3b5ec3ae55239" data-audio-src="audio/02a3b5ec3ae55239.mp3"><b>句</b>本が多いですね。<span class="audio-badge source">原声</span></button></li>
-<li><button type="button" data-target="h-005" data-audio-id="bbf506a4aded1818" data-audio-src="audio/bbf506a4aded1818.mp3"><b>句</b>これは『西遊記』ですね。<span class="audio-badge source">原声</span></button></li>
-<li><button type="button" data-target="h-006" data-audio-id="2c607de7fcee13ec" data-audio-src="audio/2c607de7fcee13ec.mp3"><b>句</b>はい、そうです。<span class="audio-badge source">原声</span></button></li>
-<li><button type="button" data-target="h-007" data-audio-id="3b93b4c5a658d6d9" data-audio-src="audio/3b93b4c5a658d6d9.mp3"><b>句</b>わたしはいつもここで本を読みます。<span class="audio-badge source">原声</span></button></li>
-<li><button type="button" data-target="h-008" data-audio-id="86aa9e5a0154637e" data-audio-src="audio/86aa9e5a0154637e.mp3"><b>句</b>そうですか。<span class="audio-badge source">原声</span></button></li>
-<li><button type="button" data-target="h-009" data-audio-id="d557eeb09c2938c0" data-audio-src="audio/d557eeb09c2938c0.mp3"><b>句</b>あのう、すみません。<span class="audio-badge source">原声</span></button></li>
-<li><button type="button" data-target="h-010" data-audio-id="274935eb39673730" data-audio-src="audio/274935eb39673730.mp3"><b>句</b>トイレはどこですか。<span class="audio-badge source">原声</span></button></li>
-<li><button type="button" data-target="h-011" data-audio-id="614e7d6f32765a4c" data-audio-src="audio/614e7d6f32765a4c.mp3"><b>句</b>トイレはあそこです。<span class="audio-badge source">原声</span></button></li>
-<li><button type="button" data-target="h-012" data-audio-id="1394b3be4f9458ab" data-audio-src="audio/1394b3be4f9458ab.mp3"><b>句</b>図書室の入り口の隣です。<span class="audio-badge source">原声</span></button></li>
-<li><button type="button" data-target="h-013" data-audio-id="38d3e9159b301ee7" data-audio-src="audio/38d3e9159b301ee7.mp3"><b>句</b>ありがとうございます。<span class="audio-badge source">原声</span></button></li>
-<li><button type="button" data-target="h-014" data-audio-id="e67cf1d741adf667" data-audio-src="audio/e67cf1d741adf667.mp3"><b>句</b>食堂未来中学校の食堂はにあります。<span class="audio-badge pending">合成音</span></button></li>
-<li><button type="button" data-target="h-015" data-audio-id="d0d782b292035b28" data-audio-src="audio/d0d782b292035b28.mp3"><b>句</b>食堂とてもおいしいです。<span class="audio-badge pending">合成音</span></button></li>
-<li><button type="button" data-target="h-016" data-audio-id="6fb5bd3bfaa5d466" data-audio-src="audio/6fb5bd3bfaa5d466.mp3"><b>句</b>が人気です。<span class="audio-badge pending">合成音</span></button></li>
-<li><button type="button" data-target="h-017" data-audio-id="a42bce10df5c5a73" data-audio-src="audio/a42bce10df5c5a73.mp3"><b>句</b>を食べます。<span class="audio-badge pending">合成音</span></button></li></ol>
+        <ol><li><button type="button" data-target="h-001" data-audio-id="a3125461501bbbe0" data-audio-src="audio/a3125461501bbbe0.mp3"><b>句</b>雑誌はここです。 <span class="audio-badge source">原声</span></button></li>
+<li><button type="button" data-target="h-002" data-audio-id="a21fda1e80e3189b" data-audio-src="audio/a21fda1e80e3189b.mp3"><b>句</b><ruby>小説<rt>しょうせつ</rt></ruby>はそこです。 <span class="audio-badge source">原声</span></button></li>
+<li><button type="button" data-target="h-003" data-audio-id="7962e5e0ad085808" data-audio-src="audio/7962e5e0ad085808.mp3"><b>句</b><ruby>辞書<rt>じしょ</rt></ruby>はあそこです。 <span class="audio-badge source">原声</span></button></li>
+<li><button type="button" data-target="h-004" data-audio-id="02a3b5ec3ae55239" data-audio-src="audio/02a3b5ec3ae55239.mp3"><b>句</b>本が多いですね。 <span class="audio-badge source">原声</span></button></li>
+<li><button type="button" data-target="h-005" data-audio-id="bbf506a4aded1818" data-audio-src="audio/bbf506a4aded1818.mp3"><b>句</b>これは『<ruby>西遊記<rt>さいゆうき</rt></ruby>』ですね。 <span class="audio-badge source">原声</span></button></li>
+<li><button type="button" data-target="h-006" data-audio-id="2c607de7fcee13ec" data-audio-src="audio/2c607de7fcee13ec.mp3"><b>句</b>はい、そうです。 <span class="audio-badge source">原声</span></button></li>
+<li><button type="button" data-target="h-007" data-audio-id="3b93b4c5a658d6d9" data-audio-src="audio/3b93b4c5a658d6d9.mp3"><b>句</b>わたしはいつもここで本を読みます。 <span class="audio-badge source">原声</span></button></li>
+<li><button type="button" data-target="h-008" data-audio-id="86aa9e5a0154637e" data-audio-src="audio/86aa9e5a0154637e.mp3"><b>句</b>そうですか。 <span class="audio-badge source">原声</span></button></li>
+<li><button type="button" data-target="h-009" data-audio-id="d557eeb09c2938c0" data-audio-src="audio/d557eeb09c2938c0.mp3"><b>句</b>あのう、すみません。 <span class="audio-badge source">原声</span></button></li>
+<li><button type="button" data-target="h-010" data-audio-id="274935eb39673730" data-audio-src="audio/274935eb39673730.mp3"><b>句</b>トイレはどこですか。 <span class="audio-badge source">原声</span></button></li>
+<li><button type="button" data-target="h-011" data-audio-id="614e7d6f32765a4c" data-audio-src="audio/614e7d6f32765a4c.mp3"><b>句</b>トイレはあそこです。 <span class="audio-badge source">原声</span></button></li>
+<li><button type="button" data-target="h-012" data-audio-id="1394b3be4f9458ab" data-audio-src="audio/1394b3be4f9458ab.mp3"><b>句</b><ruby>図書室<rt>としょしつ</rt></ruby>の<ruby>入<rt>い</rt></ruby>り<ruby>口<rt>ぐち</rt></ruby>の隣です。 <span class="audio-badge source">原声</span></button></li>
+<li><button type="button" data-target="h-013" data-audio-id="38d3e9159b301ee7" data-audio-src="audio/38d3e9159b301ee7.mp3"><b>句</b>ありがとうございます。 <span class="audio-badge source">原声</span></button></li>
+<li><button type="button" data-target="h-014" data-audio-id="e67cf1d741adf667" data-audio-src="audio/e67cf1d741adf667.mp3"><b>句</b><ruby>食堂<rt>しょくどう</rt></ruby>未来中学校の<ruby>食堂<rt>しょくどう</rt></ruby>はにあります。 <span class="audio-badge pending">合成音</span></button></li>
+<li><button type="button" data-target="h-015" data-audio-id="d0d782b292035b28" data-audio-src="audio/d0d782b292035b28.mp3"><b>句</b><ruby>食堂<rt>しょくどう</rt></ruby>とてもおいしいです。 <span class="audio-badge pending">合成音</span></button></li>
+<li><button type="button" data-target="h-016" data-audio-id="6fb5bd3bfaa5d466" data-audio-src="audio/6fb5bd3bfaa5d466.mp3"><b>句</b>が<ruby>人気<rt>にんき</rt></ruby>です。 <span class="audio-badge pending">合成音</span></button></li>
+<li><button type="button" data-target="h-017" data-audio-id="a42bce10df5c5a73" data-audio-src="audio/a42bce10df5c5a73.mp3"><b>句</b>を食べます。 <span class="audio-badge pending">合成音</span></button></li></ol>
       </div>
     </aside>
   </div>
